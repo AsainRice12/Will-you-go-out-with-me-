@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" src="yung_kai_-_blue_-_acoustic_(mp3.pm).mp3" loop></audio>
+
+    <!-- Music Toggle Button -->
+    <button id="musicToggle" class="music-btn">🔊</button>
+
+    <header>
+        <h1>I love you!</h1>
+        <p>Do you want to go out for dinner with me?</p>
+    </header>
+
+    <div class="heart-container">
+        <img src="I Love You Penguin GIF by Pudgy Penguins.gif" alt="Cute Penguin GIF" class="gif-image">
+    </div>
+
+    <div class="button-row">
+        <button class="yes-btn" id="yesBtn">Yes</button>
+        <button class="no-btn" id="noBtn">No</button>
+    </div>
+
+    <!-- Hand Emoji -->
+    <div id="hand" class="hand">🫳</div>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h2>Yay! 💖</h2>
+            <p>I can’t wait to go out with you!</p>
+            <button id="closePopup">Montage?</button>
+        </div>
+    </div>
+
+    <!-- Montage Overlay -->
+    <div id="montageOverlay" class="montage-overlay">
+        <img id="montageImage" class="montage-image" src="">
+        <button id="closeMontage" class="close-montage">✖</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
